@@ -22,7 +22,7 @@ cd flappy-bot
 npm install
 ```
 
-Create `flappy-bot/.env`:
+Rename `flappy-bot/.env.example` to `flappy-bot/.env`:
 
 ```env
 SLACK_BOT_TOKEN=xoxb...
